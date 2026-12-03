@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-12-01 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-12-01 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-12-01 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Medium | 2026-12-01 |
