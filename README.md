@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-11-11 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-11-11 |
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Medium | 2026-11-11 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-11-11 |
