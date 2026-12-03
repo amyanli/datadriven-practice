@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Medium | 2026-11-16 |
 | [Left On](./practice/sql/left-on) | SQL | Medium | 2026-11-14 |
 | [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-11-12 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Easy | 2026-11-12 |
