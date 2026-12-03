@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Easy | 2026-11-04 |
 | [The Column Shuffle](./practice/python/the-column-shuffle) | Python | Medium | 2026-11-04 |
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-11-03 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Medium | 2026-11-03 |
