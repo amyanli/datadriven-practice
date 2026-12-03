@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above Category Average](./practice/sql/above-category-average) | SQL | Easy | 2026-11-17 |
 | [Every Trace](./practice/python/every-trace) | Python | Medium | 2026-11-16 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Easy | 2026-11-16 |
 | [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Medium | 2026-11-16 |
