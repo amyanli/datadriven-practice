@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Character Clans](./practice/python/the-character-clans) | Python | Medium | 2026-11-03 |
 | [The Bit Counter](./practice/python/the-bit-counter) | Python | Easy | 2026-11-03 |
 | [The Alphabet Sorter](./practice/python/the-alphabet-sorter) | Python | Easy | 2026-11-03 |
 | [Roots and Branches](./practice/python/roots-and-branches) | Python | Medium | 2026-11-03 |
