@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Roots and Branches](./practice/python/roots-and-branches) | Python | Medium | 2026-11-03 |
 | [Rename Keys](./practice/python/rename-keys) | Python | Medium | 2026-11-02 |
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Medium | 2026-11-02 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Medium | 2026-11-02 |
