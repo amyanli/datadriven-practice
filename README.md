@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-11-06 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-06 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-11-06 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Medium | 2026-11-06 |
