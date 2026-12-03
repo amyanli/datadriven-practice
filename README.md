@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-01 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-12-01 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-12-01 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-12-01 |
