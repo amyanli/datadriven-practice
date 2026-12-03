@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Hard | 2026-12-03 |
+| [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Medium | 2026-12-03 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-03 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Medium | 2026-12-03 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-12-03 |
