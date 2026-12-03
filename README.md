@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-05 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-05 |
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Easy | 2026-11-05 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-11-05 |
