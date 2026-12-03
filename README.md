@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-11-09 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-09 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-09 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-09 |
