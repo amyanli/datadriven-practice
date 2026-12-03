@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Easy | 2026-12-02 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-12-02 |
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Easy | 2026-12-02 |
 | [The Log Pulse](./practice/python/the-log-pulse) | Python | Easy | 2026-12-02 |
