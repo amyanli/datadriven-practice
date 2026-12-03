@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-11-11 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Easy | 2026-11-10 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-10 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-10 |
