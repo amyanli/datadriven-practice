@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-12-03 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-12-03 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Easy | 2026-12-03 |
 | [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Medium | 2026-12-03 |
