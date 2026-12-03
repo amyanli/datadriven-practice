@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-10-28 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-28 |
 | [Above the Title](./practice/python/above-the-title) | Python | Medium | 2026-10-28 |
 
