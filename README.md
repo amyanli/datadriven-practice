@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-11-12 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-12 |
 | [Detect Outliers](./practice/python/detect-outliers) | Python | Medium | 2026-11-12 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Medium | 2026-11-12 |
