@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-12-01 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-12-01 |
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-12-01 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-01 |
