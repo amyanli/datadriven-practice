@@ -1,0 +1,18 @@
+# Campaign Bookend Engagement
+
+*First impression versus last. The gap.*
+
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/campaign_bookend_engagement)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-11-06 |
+| Accepted | on the first submission |
+| Time | 25 min |
+| Hints | none |
+| Query complexity | O(n log n), optimal |
+| Concepts | Counting, Common Table Expressions, Date vs Timestamp, Grouping, Min & Max, Query Basics, Sums & Averages |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
