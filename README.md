@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-11-17 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-17 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-11-17 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-17 |
