@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Never Walk Alone](./practice/python/never-walk-alone) | Python | Easy | 2026-11-17 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-11-17 |
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-11-17 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-17 |
