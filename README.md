@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-01 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-12-01 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-12-01 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-12-01 |
