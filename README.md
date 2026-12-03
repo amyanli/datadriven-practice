@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Null Counter](./practice/python/null-counter) | Python | Easy | 2026-11-30 |
 | [No Shortcuts](./practice/python/no-shortcuts) | Python | Easy | 2026-11-30 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-11-30 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-11-24 |
