@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Out of Nowhere](./practice/python/out-of-nowhere) | Python | Hard | 2026-12-03 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Easy | 2026-12-02 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Medium | 2026-12-02 |
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Easy | 2026-12-02 |
