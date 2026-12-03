@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-10 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-10 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
