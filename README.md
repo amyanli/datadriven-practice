@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-10-30 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Medium | 2026-10-29 |
 | [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-10-29 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Medium | 2026-10-29 |
