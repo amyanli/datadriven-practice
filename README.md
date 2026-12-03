@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Medium | 2026-12-03 |
 | [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Medium | 2026-12-03 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-03 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Medium | 2026-12-03 |
