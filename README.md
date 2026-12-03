@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sum of Their Parts](./practice/python/sum-of-their-parts) | Python | Medium | 2026-12-02 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-01 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Medium | 2026-12-01 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-01 |
