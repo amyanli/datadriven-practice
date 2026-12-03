@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-11-05 |
 | [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Easy | 2026-11-05 |
 | [The Column Transformer](./practice/python/the-column-transformer) | Python | Easy | 2026-11-05 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Medium | 2026-11-05 |
