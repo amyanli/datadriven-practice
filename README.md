@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Break Through](./practice/sql/break-through) | SQL | Medium | 2026-11-11 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-11-11 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-11-11 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Medium | 2026-11-11 |
