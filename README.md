@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-11-07 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Easy | 2026-11-06 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Medium | 2026-11-06 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-11-06 |
