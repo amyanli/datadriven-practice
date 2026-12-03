@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-09 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Medium | 2026-11-09 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Easy | 2026-11-09 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-11-07 |
