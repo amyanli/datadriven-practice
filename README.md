@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Easy | 2026-11-17 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-17 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Easy | 2026-11-17 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-11-17 |
