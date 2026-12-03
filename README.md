@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-11-12 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Easy | 2026-11-12 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-11-12 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-11-12 |
