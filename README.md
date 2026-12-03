@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-11-12 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Easy | 2026-11-12 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-11-12 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-12 |
