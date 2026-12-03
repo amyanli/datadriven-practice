@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-10-29 |
 | [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Easy | 2026-10-28 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-10-28 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-28 |
