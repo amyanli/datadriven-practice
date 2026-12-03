@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-01 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-12-01 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-12-01 |
