@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Easy | 2026-12-02 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-12-02 |
 | [The Cannibalization Report](./practice/sql/the-cannibalization-report) | SQL | Hard | 2026-12-02 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-12-02 |
