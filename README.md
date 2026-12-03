@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Column Transformer](./practice/python/the-column-transformer) | Python | Easy | 2026-11-05 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Medium | 2026-11-05 |
 | [The Number Miner](./practice/python/the-number-miner) | Python | Medium | 2026-11-05 |
 | [The Link Shrinker](./practice/python/the-link-shrinker) | Python | Medium | 2026-11-05 |
