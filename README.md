@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-10-30 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-10-30 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Medium | 2026-10-29 |
 | [Char Profile](./practice/python/char-profile) | Python | Medium | 2026-10-29 |
