@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-12-04 |
 | [First Contact](./practice/sql/first-contact) | SQL | Medium | 2026-12-03 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Hard | 2026-12-03 |
 | [The Firehose](./practice/python/the-firehose) | Python | Medium | 2026-12-03 |
