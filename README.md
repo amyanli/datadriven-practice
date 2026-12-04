@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-12-04 |
 | [The Standings](./practice/sql/the-standings) | SQL | Hard | 2026-12-04 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-12-04 |
 | [First Contact](./practice/sql/first-contact) | SQL | Medium | 2026-12-03 |
