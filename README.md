@@ -174,7 +174,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Medium | 2026-11-02 |
 | [Merge Counters](./practice/python/merge-counters) | Python | Medium | 2026-11-02 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Easy | 2026-11-02 |
-| [Group Average](./practice/python/group-average) | Python | Hard | 2026-11-02 |
+| [Group Average](./practice/python/group-average) | Python | Easy | 2026-11-02 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-11-02 |
 | [Find Mode](./practice/python/find-mode) | Python | Medium | 2026-10-30 |
 | [Familiar Faces](./practice/python/familiar-faces) | Python | Easy | 2026-10-30 |
