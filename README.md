@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Easy | 2026-12-04 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-04 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Easy | 2026-12-04 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-04 |
