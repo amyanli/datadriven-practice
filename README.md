@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-04 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Medium | 2026-12-04 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-12-04 |
 | [The Standings](./practice/sql/the-standings) | SQL | Hard | 2026-12-04 |
