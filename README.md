@@ -195,7 +195,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Medium | 2026-10-29 |
 | [Birds of a Feather](./practice/python/birds-of-a-feather) | Python | Medium | 2026-10-29 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-10-29 |
-| [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Easy | 2026-10-28 |
+| [The Numbered Chair](./practice/python/the-numbered-chair) | Python | Medium | 2026-10-28 |
 | [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-10-28 |
 | [The First Encounter](./practice/python/the-first-encounter) | Python | Easy | 2026-10-28 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-28 |
