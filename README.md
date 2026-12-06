@@ -114,7 +114,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-11-11 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-11-11 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Medium | 2026-11-11 |
-| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Medium | 2026-11-11 |
+| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-11-11 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-11 |
 | [Top Regions by Critical Alerts](./practice/sql/top-regions-by-critical-alerts) | SQL | Hard | 2026-11-11 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-11-11 |
