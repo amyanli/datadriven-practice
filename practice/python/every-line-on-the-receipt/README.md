@@ -2,7 +2,7 @@
 
 *Nested deep inside the receipt. Pull every item out.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/every_line_on_the_receipt)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/every_line_on_the_receipt)
 
 ## How it went
 
