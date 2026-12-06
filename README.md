@@ -187,7 +187,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Group Average](./practice/python/group-average) | Python | Hard | 2026-11-02 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-11-02 |
 | [Find Mode](./practice/python/find-mode) | Python | Medium | 2026-10-30 |
-| [Familiar Faces](./practice/python/familiar-faces) | Python | Easy | 2026-10-30 |
+| [Familiar Faces](./practice/python/familiar-faces) | Python | Medium | 2026-10-30 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-10-30 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-10-30 |
 | [Closing Bell](./practice/python/closing-bell) | Python | Easy | 2026-10-29 |

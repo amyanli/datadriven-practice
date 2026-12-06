@@ -2,7 +2,7 @@
 
 *The same signals keep coming back. Count how often they meet.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/familiar_faces)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/familiar_faces)
 
 ## How it went
 
