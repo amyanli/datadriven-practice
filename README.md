@@ -131,7 +131,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-11-10 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Medium | 2026-11-10 |
-| [The Costliest Trio](./practice/sql/the-costliest-trio) | SQL | Medium | 2026-11-10 |
+| [The Costliest Trio](./practice/sql/the-costliest-trio) | SQL | Hard | 2026-11-10 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-11-09 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-09 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-09 |

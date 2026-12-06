@@ -2,7 +2,7 @@
 
 *Three products, one price tag. Find the bundles that cost the least.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_costliest_trio)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_costliest_trio)
 
 ## How it went
 
