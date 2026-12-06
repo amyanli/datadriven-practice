@@ -182,7 +182,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Roots and Branches](./practice/python/roots-and-branches) | Python | Medium | 2026-11-03 |
 | [Rename Keys](./practice/python/rename-keys) | Python | Medium | 2026-11-02 |
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Medium | 2026-11-02 |
-| [Merge Counters](./practice/python/merge-counters) | Python | Medium | 2026-11-02 |
+| [Merge Counters](./practice/python/merge-counters) | Python | Easy | 2026-11-02 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2026-11-02 |
 | [Group Average](./practice/python/group-average) | Python | Easy | 2026-11-02 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-11-02 |
