@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-06 |
 | [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-12-04 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-12-04 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-04 |
