@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-11-17 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-17 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Medium | 2026-11-17 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-11-17 |
+| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-17 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-17 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-17 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-11-17 |
