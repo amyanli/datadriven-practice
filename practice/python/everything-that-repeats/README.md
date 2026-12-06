@@ -2,7 +2,7 @@
 
 *Say it once, then say how many times it stayed.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/everything_that_repeats)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/everything_that_repeats)
 
 ## How it went
 
