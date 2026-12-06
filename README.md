@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-17 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-11-17 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Medium | 2026-11-17 |
-| [Above Category Average](./practice/sql/above-category-average) | SQL | Easy | 2026-11-17 |
+| [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-11-17 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-11-16 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-11-16 |
 | [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Easy | 2026-11-16 |
