@@ -148,7 +148,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-06 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Medium | 2026-11-06 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-06 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Hard | 2026-11-06 |
+| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-11-06 |
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-11-06 |
 | [The Email Ranker](./practice/python/the-email-ranker) | Python | Hard | 2026-11-06 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-06 |
