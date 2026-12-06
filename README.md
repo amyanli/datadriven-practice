@@ -121,7 +121,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-11-11 |
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Medium | 2026-11-11 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-11-11 |
-| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Easy | 2026-11-11 |
+| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-11-11 |
 | [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-11-11 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-11-10 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-10 |
