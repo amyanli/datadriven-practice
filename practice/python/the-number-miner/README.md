@@ -2,7 +2,7 @@
 
 *JSON strings are hiding numeric secrets. Dig them out.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_number_miner)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_number_miner)
 
 ## How it went
 
