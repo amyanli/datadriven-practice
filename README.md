@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-12-03 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-12-03 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Easy | 2026-12-03 |
-| [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Medium | 2026-12-03 |
+| [Top Percentile Spenders](./practice/sql/top-percentile-spenders) | SQL | Hard | 2026-12-03 |
 | [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Hard | 2026-12-03 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-03 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-12-03 |
