@@ -2,7 +2,7 @@
 
 *Every number is looking for its other half.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_complement_hunt)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_complement_hunt)
 
 ## How it went
 
