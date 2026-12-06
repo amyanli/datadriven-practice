@@ -138,7 +138,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-11-09 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-09 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Easy | 2026-11-09 |
-| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-11-07 |
+| [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-11-07 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-11-06 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-11-06 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-06 |
