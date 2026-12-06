@@ -2,7 +2,7 @@
 
 *Check if all As appear before all Bs.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/ordered_character_check)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/ordered_character_check)
 
 ## How it went
 
