@@ -2,7 +2,7 @@
 
 *Long addresses have aliases - you give them out, you keep the map.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_link_shrinker)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_link_shrinker)
 
 ## How it went
 
