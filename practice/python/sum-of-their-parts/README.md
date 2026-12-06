@@ -2,7 +2,7 @@
 
 *A stream of raw actions, folded into one portrait per person.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/sum_of_their_parts)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/sum_of_their_parts)
 
 ## How it went
 
