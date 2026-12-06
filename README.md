@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-04 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Medium | 2026-12-04 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-12-04 |
-| [The Standings](./practice/sql/the-standings) | SQL | Hard | 2026-12-04 |
+| [The Standings](./practice/sql/the-standings) | SQL | Medium | 2026-12-04 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-12-04 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-03 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-12-03 |
