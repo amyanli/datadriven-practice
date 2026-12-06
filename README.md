@@ -164,7 +164,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-05 |
 | [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-05 |
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Easy | 2026-11-05 |
-| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-11-05 |
+| [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-11-05 |
 | [The Crowd Splitter](./practice/python/the-crowd-splitter) | Python | Easy | 2026-11-05 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-11-05 |
 | [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Medium | 2026-11-05 |
