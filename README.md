@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Easy | 2026-11-05 |
 | [Campaign Conversion Window](./practice/sql/campaign-conversion-window) | SQL | Hard | 2026-11-05 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-11-05 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-11-05 |
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-11-05 |
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-11-05 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-11-05 |
 | [The Crowd Splitter](./practice/python/the-crowd-splitter) | Python | Easy | 2026-11-05 |
