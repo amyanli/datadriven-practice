@@ -108,7 +108,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-11-11 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-11-11 |
 | [Category Buyers](./practice/sql/category-buyers) | SQL | Medium | 2026-11-11 |
-| [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-11-11 |
+| [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-11-11 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-11-11 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-11 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-11-11 |
