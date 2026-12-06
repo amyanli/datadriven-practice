@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Number Miner](./practice/python/the-number-miner) | Python | Medium | 2026-11-05 |
 | [The Link Shrinker](./practice/python/the-link-shrinker) | Python | Medium | 2026-11-05 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-11-05 |
-| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Easy | 2026-11-04 |
+| [The Tree Measurer](./practice/python/the-tree-measurer) | Python | Medium | 2026-11-04 |
 | [The Column Shuffle](./practice/python/the-column-shuffle) | Python | Medium | 2026-11-04 |
 | [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-11-03 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-11-03 |
