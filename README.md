@@ -92,7 +92,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Easy | 2026-11-16 |
 | [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Medium | 2026-11-16 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-11-16 |
-| [Left On](./practice/sql/left-on) | SQL | Medium | 2026-11-14 |
+| [Left On](./practice/sql/left-on) | SQL | Hard | 2026-11-14 |
 | [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-11-12 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-11-12 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-11-12 |
