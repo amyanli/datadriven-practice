@@ -63,7 +63,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [No Shortcuts](./practice/python/no-shortcuts) | Python | Easy | 2026-11-30 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-11-30 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-11-24 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Medium | 2026-11-24 |
+| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-24 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-11-24 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-11-19 |
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-11-19 |
