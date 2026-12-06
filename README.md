@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-12-01 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-12-01 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Easy | 2026-12-01 |
-| [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Medium | 2026-12-01 |
+| [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-12-01 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-01 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-11-30 |
 | [No Shortcuts](./practice/python/no-shortcuts) | Python | Easy | 2026-11-30 |
