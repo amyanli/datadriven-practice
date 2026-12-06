@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-12-04 |
 | [The Standings](./practice/sql/the-standings) | SQL | Hard | 2026-12-04 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-12-04 |
-| [First Contact](./practice/sql/first-contact) | SQL | Medium | 2026-12-03 |
+| [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-03 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-12-03 |
 | [The Firehose](./practice/python/the-firehose) | Python | Hard | 2026-12-03 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-12-03 |
