@@ -2,7 +2,7 @@
 
 *Most values are normal. Some are suspicious.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/detect_outliers)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/detect_outliers)
 
 ## How it went
 
