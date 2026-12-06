@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-11-12 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-12 |
 | [Detect Outliers](./practice/python/detect-outliers) | Python | Medium | 2026-11-12 |
-| [Corner to Corner](./practice/python/corner-to-corner) | Python | Medium | 2026-11-12 |
+| [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-11-12 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-11-12 |
 | [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-11-12 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-11-11 |
