@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-12-02 |
 | [The Cannibalization Report](./practice/sql/the-cannibalization-report) | SQL | Hard | 2026-12-02 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-12-02 |
-| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Easy | 2026-12-02 |
+| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-02 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-12-02 |
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-02 |
 | [The Log Pulse](./practice/python/the-log-pulse) | Python | Hard | 2026-12-02 |
