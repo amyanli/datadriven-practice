@@ -102,7 +102,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Detect Outliers](./practice/python/detect-outliers) | Python | Medium | 2026-11-12 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Medium | 2026-11-12 |
 | [Column Range](./practice/python/column-range) | Python | Easy | 2026-11-12 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Medium | 2026-11-12 |
+| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-11-12 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-11-11 |
 | [Batch Records](./practice/python/batch-records) | Python | Easy | 2026-11-11 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-11-11 |
