@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Email Census](./practice/sql/email-census) | SQL | Easy | 2026-12-04 |
+| [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-12-04 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-12-04 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-04 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-04 |
