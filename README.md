@@ -168,7 +168,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Crowd Splitter](./practice/python/the-crowd-splitter) | Python | Easy | 2026-11-05 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-11-05 |
 | [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Easy | 2026-11-05 |
-| [The Column Transformer](./practice/python/the-column-transformer) | Python | Easy | 2026-11-05 |
+| [The Column Transformer](./practice/python/the-column-transformer) | Python | Hard | 2026-11-05 |
 | [Carry the One](./practice/python/carry-the-one) | Python | Hard | 2026-11-05 |
 | [The Number Miner](./practice/python/the-number-miner) | Python | Hard | 2026-11-05 |
 | [The Link Shrinker](./practice/python/the-link-shrinker) | Python | Hard | 2026-11-05 |
