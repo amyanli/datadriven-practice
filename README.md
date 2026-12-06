@@ -150,7 +150,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-06 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Hard | 2026-11-06 |
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-11-06 |
-| [The Email Ranker](./practice/python/the-email-ranker) | Python | Medium | 2026-11-06 |
+| [The Email Ranker](./practice/python/the-email-ranker) | Python | Hard | 2026-11-06 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-06 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-11-06 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-11-06 |

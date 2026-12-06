@@ -2,7 +2,7 @@
 
 *Some inboxes see more action.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_email_ranker)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_email_ranker)
 
 ## How it went
 
