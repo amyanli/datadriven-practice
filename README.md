@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Medium | 2026-11-18 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Easy | 2026-11-17 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-11-17 |
-| [Never Walk Alone](./practice/python/never-walk-alone) | Python | Easy | 2026-11-17 |
+| [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-11-17 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-11-17 |
 | [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-11-17 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-17 |
