@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-12-08 |
 | [Steady State](./practice/python/steady-state) | Python | Medium | 2026-12-08 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-08 |
 | [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-12-08 |
