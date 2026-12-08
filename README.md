@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-12-08 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-12-08 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-12-06 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-06 |
