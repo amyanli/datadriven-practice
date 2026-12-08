@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-08 |
 | [Single Element Among Pairs](./practice/python/single-element-among-pairs) | Python | Easy | 2026-12-08 |
 | [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-12-08 |
 | [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-12-08 |
