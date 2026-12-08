@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Medium | 2026-12-08 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-08 |
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-12-08 |
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-08 |
