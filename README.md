@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-12-08 |
 | [Creatures of Habit](./practice/sql/creatures-of-habit) | SQL | Hard | 2026-12-08 |
 | [Cache Efficiency](./practice/sql/cache-efficiency) | SQL | Hard | 2026-12-08 |
 | [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Medium | 2026-12-08 |
