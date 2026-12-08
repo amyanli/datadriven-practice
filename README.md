@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-12-08 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-12-08 |
 | [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-12-08 |
 | [Creatures of Habit](./practice/sql/creatures-of-habit) | SQL | Hard | 2026-12-08 |
