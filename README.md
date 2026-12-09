@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Progress Milestones](./practice/python/progress-milestones) | Python | Medium | 2026-12-09 |
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-12-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-12-08 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-08 |
