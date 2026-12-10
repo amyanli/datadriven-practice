@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-12-10 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-10 |
 | [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-10 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-10 |
