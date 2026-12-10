@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-10 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-10 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-12-10 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-10 |
