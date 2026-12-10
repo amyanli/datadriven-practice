@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Reviewer Performance Metrics](./practice/sql/reviewer-performance-metrics) | SQL | Medium | 2026-12-10 |
 | [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Hard | 2026-12-10 |
 | [Before the Rush](./practice/sql/before-the-rush) | SQL | Medium | 2026-12-10 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-12-09 |
