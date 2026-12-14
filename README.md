@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-12-14 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-12-14 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-12-14 |
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-10 |
