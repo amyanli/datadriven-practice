@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-12-14 |
 | [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-12-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-14 |
 | [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-12-14 |
