@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-14 |
 | [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-12-14 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-12-14 |
 | [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-12-14 |
