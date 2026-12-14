@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-10 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-10 |
 | [Reviewer Performance Metrics](./practice/sql/reviewer-performance-metrics) | SQL | Medium | 2026-12-10 |
-| [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Hard | 2026-12-10 |
+| [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Medium | 2026-12-10 |
 | [Before the Rush](./practice/sql/before-the-rush) | SQL | Medium | 2026-12-10 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-12-09 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-09 |

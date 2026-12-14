@@ -2,7 +2,7 @@
 
 *A roster earns its names one piece at a time.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_prolific_few)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_prolific_few)
 
 ## How it went
 
