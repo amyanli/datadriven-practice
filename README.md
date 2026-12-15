@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-12-15 |
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-12-15 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-15 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-12-15 |
