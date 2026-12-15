@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-12-15 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-15 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-15 |
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-12-15 |
