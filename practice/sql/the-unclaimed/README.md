@@ -2,7 +2,7 @@
 
 *Every account was issued to someone. A few answer to no one.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_unclaimed)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_unclaimed)
 
 ## How it went
 
