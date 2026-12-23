@@ -190,7 +190,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-10 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-10 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-10 |
-| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-11-10 |
+| [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
 | [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-11-10 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-10 |
