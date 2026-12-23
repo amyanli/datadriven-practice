@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-11-12 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-11-12 |
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-12 |
-| [Detect Outliers](./practice/python/detect-outliers) | Python | Easy | 2026-11-12 |
+| [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-11-12 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-11-12 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-11-12 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-11-12 |
