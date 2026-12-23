@@ -101,7 +101,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Long Road Live](./practice/sql/the-long-road-live) | SQL | Hard | 2026-12-02 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-12-02 |
 | [The New Arrival](./practice/sql/the-new-arrival) | SQL | Hard | 2026-12-02 |
-| [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-12-02 |
+| [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-12-02 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-02 |
 | [Consistent High-Quantity Revenue](./practice/sql/consistent-high-quantity-revenue) | SQL | Medium | 2026-12-02 |
 | [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-02 |
