@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Reviewer Performance Metrics](./practice/sql/reviewer-performance-metrics) | SQL | Medium | 2026-12-10 |
 | [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Medium | 2026-12-10 |
 | [Before the Rush](./practice/sql/before-the-rush) | SQL | Medium | 2026-12-10 |
-| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-12-09 |
+| [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-12-09 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-09 |
 | [The Bug Spotter](./practice/python/the-bug-spotter) | Python | Easy | 2026-12-09 |
 | [The Bouncer](./practice/python/the-bouncer) | Python | Hard | 2026-12-09 |
