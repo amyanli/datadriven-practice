@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-11-10 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-10 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-11-10 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-10 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-11-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-11-10 |
