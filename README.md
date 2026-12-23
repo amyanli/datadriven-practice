@@ -122,7 +122,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-01 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-12-01 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-01 |
-| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-11-30 |
+| [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-11-30 |
 | [No Shortcuts](./practice/python/no-shortcuts) | Python | Easy | 2026-11-30 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-11-30 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-24 |
