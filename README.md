@@ -157,7 +157,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-16 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-11-14 |
 | [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-11-12 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-11-12 |
+| [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-11-12 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-11-12 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-11-12 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-11-12 |
