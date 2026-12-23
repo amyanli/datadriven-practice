@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-12-03 |
 | [The Firehose](./practice/python/the-firehose) | Python | Hard | 2026-12-03 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-12-03 |
-| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-12-03 |
+| [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2026-12-03 |
 | [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-03 |
 | [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-12-03 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-03 |
