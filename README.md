@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-03 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-12-03 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-03 |
-| [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Hard | 2026-12-03 |
+| [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2026-12-03 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-03 |
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-12-03 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-12-03 |
