@@ -148,7 +148,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-17 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-17 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-17 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-11-17 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-11-17 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-11-17 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-11-17 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-11-16 |
