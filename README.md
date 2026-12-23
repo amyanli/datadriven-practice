@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-03 |
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-12-03 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-03 |
-| [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-12-03 |
+| [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-12-03 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-03 |
 | [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2026-12-03 |
 | [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-03 |
