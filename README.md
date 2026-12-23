@@ -164,7 +164,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Down the Line](./practice/python/down-the-line) | Python | Medium | 2026-11-12 |
 | [Detect Outliers](./practice/python/detect-outliers) | Python | Easy | 2026-11-12 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-11-12 |
-| [Column Range](./practice/python/column-range) | Python | Easy | 2026-11-12 |
+| [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-11-12 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-11-12 |
 | [Caesar Shift Check](./practice/python/caesar-shift-check) | Python | Hard | 2026-11-11 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-11 |
