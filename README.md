@@ -203,7 +203,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-11-09 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-07 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-11-06 |
-| [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-11-06 |
+| [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-11-06 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-06 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-06 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-11-06 |
