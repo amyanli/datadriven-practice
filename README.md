@@ -170,7 +170,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-11-11 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-11-11 |
 | [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-11-11 |
-| [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-11-11 |
+| [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-11-11 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-11-11 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-11-11 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-11-11 |
