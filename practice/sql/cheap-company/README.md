@@ -1,8 +1,8 @@
-# The Costliest Trio
+# Cheap Company
 
-*Three products, one price tag. Find the bundles that cost the least.*
+*Every cheap thing needs two friends*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_costliest_trio)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/cheap_company)
 
 ## How it went
 

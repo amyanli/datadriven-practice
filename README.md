@@ -194,7 +194,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
 | [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-11-10 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-10 |
-| [The Costliest Trio](./practice/sql/the-costliest-trio) | SQL | Hard | 2026-11-10 |
+| [Cheap Company](./practice/sql/cheap-company) | SQL | Hard | 2026-11-10 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-09 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-09 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-09 |
