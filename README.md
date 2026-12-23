@@ -128,7 +128,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-24 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-24 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-11-24 |
-| [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-11-19 |
+| [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-11-19 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-11-19 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-11-19 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-11-19 |
