@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-12-15 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-15 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-12-14 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-12-14 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-14 |
 | [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-12-14 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-12-14 |
 | [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-12-14 |
