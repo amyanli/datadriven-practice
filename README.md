@@ -146,7 +146,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-17 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-11-17 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-17 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-17 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-17 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-11-17 |
 | [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-11-17 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-11-17 |
