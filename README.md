@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-11-17 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-11-17 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-11-17 |
-| [Into One Stream](./practice/python/into-one-stream) | Python | Easy | 2026-11-17 |
+| [Some Came Alone](./practice/python/some-came-alone) | Python | Easy | 2026-11-17 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-11-17 |
 | [High Water](./practice/python/high-water) | Python | Easy | 2026-11-17 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-11-17 |
