@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-12-14 |
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-10 |
 | [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-10 |
-| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-10 |
+| [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-10 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-10 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-10 |
 | [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-10 |
