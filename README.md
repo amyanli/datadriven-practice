@@ -192,7 +192,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
-| [Against the Grain](./practice/python/against-the-grain) | Python | Medium | 2026-11-10 |
+| [Turning the Tables](./practice/python/turning-the-tables) | Python | Medium | 2026-11-10 |
 | [Absent Without Leave](./practice/python/absent-without-leave) | Python | Hard | 2026-11-10 |
 | [The Costliest Trio](./practice/sql/the-costliest-trio) | SQL | Hard | 2026-11-10 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-11-09 |
