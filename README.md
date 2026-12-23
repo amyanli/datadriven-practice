@@ -219,7 +219,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-06 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-06 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-06 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-06 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-06 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-06 |
 | [Weekly Build Status Report](./practice/sql/weekly-build-status-report) | SQL | Hard | 2026-11-06 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-11-05 |
