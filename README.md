@@ -215,7 +215,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-11-06 |
 | [The Email Ranker](./practice/python/the-email-ranker) | Python | Hard | 2026-11-06 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-06 |
-| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-11-06 |
+| [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-06 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-06 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-06 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-06 |
