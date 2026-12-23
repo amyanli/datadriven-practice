@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-12-04 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-12-04 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-04 |
-| [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-12-04 |
+| [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-12-04 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-12-04 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-04 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-12-04 |
