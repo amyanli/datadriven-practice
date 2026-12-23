@@ -238,7 +238,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-11-05 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-11-04 |
 | [Assigned Seating](./practice/python/assigned-seating) | Python | Medium | 2026-11-04 |
-| [The Character Map](./practice/python/the-character-map) | Python | Easy | 2026-11-03 |
+| [Initials Only](./practice/python/initials-only) | Python | Easy | 2026-11-03 |
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-11-03 |
 | [The Bit Counter](./practice/python/the-bit-counter) | Python | Easy | 2026-11-03 |
 | [The Alphabet Sorter](./practice/python/the-alphabet-sorter) | Python | Medium | 2026-11-03 |
