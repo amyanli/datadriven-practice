@@ -182,7 +182,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Top Regions by Critical Alerts](./practice/sql/top-regions-by-critical-alerts) | SQL | Hard | 2026-11-11 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-11-11 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-11-11 |
-| [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-11-11 |
+| [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-11-11 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-11-11 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-11-11 |
 | [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-11-11 |
