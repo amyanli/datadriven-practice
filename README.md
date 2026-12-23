@@ -198,7 +198,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-11-09 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-09 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-09 |
-| [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-09 |
+| [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-09 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-09 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-11-09 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-07 |
