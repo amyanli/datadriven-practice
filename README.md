@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-12-14 |
 | [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-12-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-14 |
-| [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-12-14 |
+| [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-12-14 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-12-14 |
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-12-14 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-12-14 |
