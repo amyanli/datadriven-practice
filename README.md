@@ -153,7 +153,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-11-17 |
 | [Every Trace](./practice/python/every-trace) | Python | Easy | 2026-11-16 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-11-16 |
-| [Every Line on the Receipt](./practice/python/every-line-on-the-receipt) | Python | Easy | 2026-11-16 |
+| [Everything in the Basket](./practice/python/everything-in-the-basket) | Python | Easy | 2026-11-16 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-11-16 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-11-14 |
 | [Competing Standards](./practice/sql/competing-standards) | SQL | Hard | 2026-11-12 |
