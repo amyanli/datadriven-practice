@@ -86,7 +86,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Firehose](./practice/python/the-firehose) | Python | Hard | 2026-12-03 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-12-03 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-12-03 |
-| [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-03 |
+| [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-03 |
 | [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-12-03 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-03 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-12-03 |
