@@ -134,7 +134,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-11-19 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-19 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-11-19 |
-| [Explode List](./practice/python/explode-list) | Python | Easy | 2026-11-19 |
+| [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-11-19 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-11-18 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-11-17 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-11-17 |
