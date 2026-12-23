@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-12-15 |
 | [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-12-15 |
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-12-15 |
-| [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-15 |
+| [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-15 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-15 |
 | [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-12-15 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-15 |
