@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-19 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-11-19 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-11-19 |
-| [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-11-18 |
+| [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-11-18 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-11-17 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-11-17 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-11-17 |
