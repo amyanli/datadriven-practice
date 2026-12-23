@@ -108,7 +108,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-12-02 |
 | [Personal Bests](./practice/python/personal-bests) | Python | Hard | 2026-12-02 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-01 |
-| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-12-01 |
+| [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-12-01 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-01 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-12-01 |
