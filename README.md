@@ -78,7 +78,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-12-04 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-12-04 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-12-04 |
-| [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-12-04 |
+| [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-12-04 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-12-04 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-12-04 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-12-03 |
