@@ -1,8 +1,8 @@
-# Sum of Their Parts
+# Personal Bests
 
-*A stream of raw actions, folded into one portrait per person.*
+*Everyone gets to keep three*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/sum_of_their_parts)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/personal_bests)
 
 ## How it went
 
