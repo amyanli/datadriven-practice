@@ -188,7 +188,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Back to Back](./practice/python/back-to-back) | Python | Medium | 2026-11-11 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-11-10 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-10 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-10 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-11-10 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-11-10 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-11-10 |
