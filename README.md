@@ -88,7 +88,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-12-03 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-12-03 |
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-12-03 |
-| [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-12-03 |
+| [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-03 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-12-03 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-03 |
 | [Deploy Velocity](./practice/sql/deploy-velocity) | SQL | Hard | 2026-12-03 |
