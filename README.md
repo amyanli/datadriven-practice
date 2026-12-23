@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-12-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-12-08 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-08 |
-| [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-12-08 |
+| [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-12-08 |
 | [Steady State](./practice/python/steady-state) | Python | Medium | 2026-12-08 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-08 |
 | [The Same Hour](./practice/sql/the-same-hour) | SQL | Hard | 2026-12-08 |
