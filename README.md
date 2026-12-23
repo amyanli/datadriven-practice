@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-14 |
 | [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-12-14 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-12-14 |
-| [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-12-14 |
+| [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-12-14 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-12-14 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-14 |
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-10 |
