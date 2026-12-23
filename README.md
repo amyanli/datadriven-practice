@@ -92,7 +92,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-12-03 |
 | [The Price of Loyalty](./practice/sql/the-price-of-loyalty) | SQL | Hard | 2026-12-03 |
 | [Since We Last Shipped](./practice/sql/since-we-last-shipped) | SQL | Hard | 2026-12-03 |
-| [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-03 |
+| [The Ghost Majority](./practice/sql/the-ghost-majority) | SQL | Medium | 2026-12-03 |
 | [Comings and Goings](./practice/sql/comings-and-goings) | SQL | Easy | 2026-12-03 |
 | [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-12-03 |
 | [Out of Nowhere](./practice/python/out-of-nowhere) | Python | Hard | 2026-12-03 |
