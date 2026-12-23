@@ -1,8 +1,8 @@
-# The Column Shuffle
+# Assigned Seating
 
-*Rows in, columns out. Number them.*
+*Your money must share one row*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_column_shuffle)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/assigned_seating)
 
 ## How it went
 
