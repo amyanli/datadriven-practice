@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-10 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-10 |
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-12-10 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-10 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-10 |
 | [The Unclaimed](./practice/sql/the-unclaimed) | SQL | Hard | 2026-12-10 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-10 |
 | [Reviewer Performance Metrics](./practice/sql/reviewer-performance-metrics) | SQL | Medium | 2026-12-10 |
