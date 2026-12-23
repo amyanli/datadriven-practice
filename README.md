@@ -179,7 +179,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-11-11 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-11-11 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-11-11 |
-| [Top Regions by Critical Alerts](./practice/sql/top-regions-by-critical-alerts) | SQL | Hard | 2026-11-11 |
+| [Where It Hurts](./practice/sql/where-it-hurts) | SQL | Hard | 2026-11-11 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-11-11 |
 | [Personnel Records](./practice/sql/personnel-records) | SQL | Easy | 2026-11-11 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-11-11 |
