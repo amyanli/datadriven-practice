@@ -62,7 +62,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Creatures of Habit](./practice/sql/creatures-of-habit) | SQL | Hard | 2026-12-08 |
 | [Cache Efficiency](./practice/sql/cache-efficiency) | SQL | Hard | 2026-12-08 |
 | [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Hard | 2026-12-08 |
-| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-08 |
+| [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-12-08 |
 | [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-12-08 |
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-08 |
 | [Left Hanging](./practice/python/left-hanging) | Python | Easy | 2026-12-08 |
