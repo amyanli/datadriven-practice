@@ -1,8 +1,8 @@
-# The Complement Hunt
+# The Sum of Us
 
-*Every number is looking for its other half.*
+*Mr Right already walked past you*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_complement_hunt)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_sum_of_us)
 
 ## How it went
 

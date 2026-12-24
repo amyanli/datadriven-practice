@@ -230,7 +230,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-11-05 |
 | [The Crowd Splitter](./practice/python/the-crowd-splitter) | Python | Easy | 2026-11-05 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-11-05 |
-| [The Complement Hunt](./practice/python/the-complement-hunt) | Python | Medium | 2026-11-05 |
+| [The Sum of Us](./practice/python/the-sum-of-us) | Python | Medium | 2026-11-05 |
 | [Marked for Change](./practice/python/marked-for-change) | Python | Hard | 2026-11-05 |
 | [Neighborly Debts](./practice/python/neighborly-debts) | Python | Hard | 2026-11-05 |
 | [Buried in the Logs](./practice/python/buried-in-the-logs) | Python | Hard | 2026-11-05 |
