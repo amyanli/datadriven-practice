@@ -1,8 +1,8 @@
-# Single Element Among Pairs
+# Left Hanging
 
-*One element has no partner.*
+*Everyone else heard back*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/single_element_among_pairs)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/left_hanging)
 
 ## How it went
 
