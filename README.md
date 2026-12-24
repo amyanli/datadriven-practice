@@ -109,7 +109,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Personal Bests](./practice/python/personal-bests) | Python | Hard | 2026-12-02 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-01 |
 | [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-12-01 |
-| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-01 |
+| [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-12-01 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-12-01 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-12-01 |
