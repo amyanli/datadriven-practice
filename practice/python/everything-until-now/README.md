@@ -1,8 +1,8 @@
-# The Bug Spotter
+# Everything Until Now
 
-*It compiles. The answer is still wrong.*
+*You never really get over Monday*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_bug_spotter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/everything_until_now)
 
 ## How it went
 
