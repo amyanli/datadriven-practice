@@ -1,8 +1,8 @@
-# The Email Ranker
+# Reply All
 
-*Some inboxes see more action.*
+*Someone is winning at email*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_email_ranker)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/reply_all)
 
 ## How it went
 
