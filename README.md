@@ -104,7 +104,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-12-02 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-02 |
 | [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-12-02 |
-| [Ordered Character Check](./practice/python/ordered-character-check) | Python | Medium | 2026-12-02 |
+| [The Last to Arrive](./practice/python/the-last-to-arrive) | Python | Medium | 2026-12-02 |
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-12-02 |
 | [Personal Bests](./practice/python/personal-bests) | Python | Hard | 2026-12-02 |
 | [The Ones That Count](./practice/python/the-ones-that-count) | Python | Easy | 2026-12-01 |
