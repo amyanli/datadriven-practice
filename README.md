@@ -133,7 +133,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-11-19 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-11-19 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-19 |
-| [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-11-19 |
+| [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-11-19 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-11-19 |
 | [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-11-18 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-11-17 |
