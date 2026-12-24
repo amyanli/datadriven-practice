@@ -249,7 +249,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2026-11-02 |
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-11-02 |
 | [Footprints in the Feed](./practice/python/footprints-in-the-feed) | Python | Medium | 2026-11-02 |
-| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-10-30 |
+| [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-10-30 |
 | [Familiar Faces](./practice/python/familiar-faces) | Python | Medium | 2026-10-30 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-10-30 |
 | [Double Duty](./practice/python/double-duty) | Python | Medium | 2026-10-30 |
