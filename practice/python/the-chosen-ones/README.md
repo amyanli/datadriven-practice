@@ -1,8 +1,8 @@
-# The Bit Counter
+# The Chosen Ones
 
-*How many lights are on in the binary representation?*
+*The zeros showed up for nothing*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_bit_counter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_chosen_ones)
 
 ## How it went
 

@@ -240,7 +240,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Assigned Seating](./practice/python/assigned-seating) | Python | Medium | 2026-11-04 |
 | [Initials Only](./practice/python/initials-only) | Python | Easy | 2026-11-03 |
 | [Mistaken Identities](./practice/python/mistaken-identities) | Python | Easy | 2026-11-03 |
-| [The Bit Counter](./practice/python/the-bit-counter) | Python | Easy | 2026-11-03 |
+| [The Chosen Ones](./practice/python/the-chosen-ones) | Python | Easy | 2026-11-03 |
 | [Shared Beginnings](./practice/python/shared-beginnings) | Python | Medium | 2026-11-03 |
 | [What Lies Within](./practice/python/what-lies-within) | Python | Medium | 2026-11-03 |
 | [Under an Alias](./practice/python/under-an-alias) | Python | Easy | 2026-11-02 |
