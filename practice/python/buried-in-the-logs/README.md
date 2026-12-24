@@ -1,8 +1,8 @@
-# The Number Miner
+# Buried in the Logs
 
-*JSON strings are hiding numeric secrets. Dig them out.*
+*42 was buried more than once*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_number_miner)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/buried_in_the_logs)
 
 ## How it went
 
