@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-12-15 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-12-15 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-12-15 |
-| [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-12-15 |
+| [The Wandering Cart](./practice/sql/the-wandering-cart) | SQL | Easy | 2026-12-15 |
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-12-15 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-15 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-15 |
