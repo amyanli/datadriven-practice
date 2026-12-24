@@ -130,7 +130,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-11-24 |
 | [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-11-19 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-11-19 |
-| [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-11-19 |
+| [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-11-19 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-11-19 |
 | [Everyone's a Critic](./practice/sql/everyone-s-a-critic) | SQL | Medium | 2026-11-19 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-11-19 |
