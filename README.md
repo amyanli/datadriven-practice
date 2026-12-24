@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Steady State](./practice/python/steady-state) | Python | Medium | 2026-12-08 |
 | [Back From the Brink](./practice/sql/back-from-the-brink) | SQL | Medium | 2026-12-08 |
 | [The Same Hour](./practice/sql/the-same-hour) | SQL | Hard | 2026-12-08 |
-| [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-12-08 |
+| [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-12-08 |
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-12-08 |
 | [Creatures of Habit](./practice/sql/creatures-of-habit) | SQL | Hard | 2026-12-08 |
 | [Life on the Edge](./practice/sql/life-on-the-edge) | SQL | Hard | 2026-12-08 |
