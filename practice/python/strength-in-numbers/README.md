@@ -1,8 +1,8 @@
-# The Crowd Splitter
+# Strength in Numbers
 
-*The middle holds even with a dominant outlier.*
+*Everyone else teamed up and lost*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_crowd_splitter)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/strength_in_numbers)
 
 ## How it went
 

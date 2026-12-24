@@ -228,7 +228,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-05 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-11-05 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-11-05 |
-| [The Crowd Splitter](./practice/python/the-crowd-splitter) | Python | Easy | 2026-11-05 |
+| [Strength in Numbers](./practice/python/strength-in-numbers) | Python | Easy | 2026-11-05 |
 | [The Crowd Pleaser](./practice/python/the-crowd-pleaser) | Python | Easy | 2026-11-05 |
 | [The Sum of Us](./practice/python/the-sum-of-us) | Python | Medium | 2026-11-05 |
 | [Marked for Change](./practice/python/marked-for-change) | Python | Hard | 2026-11-05 |
