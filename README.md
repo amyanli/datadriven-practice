@@ -136,7 +136,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-11-19 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-11-19 |
 | [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-11-18 |
-| [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-11-17 |
+| [The Price of a Glance](./practice/sql/the-price-of-a-glance) | SQL | Medium | 2026-11-17 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-11-17 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-11-17 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-11-17 |
