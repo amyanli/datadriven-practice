@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-12-15 |
 | [Under Another Name](./practice/sql/under-another-name) | SQL | Easy | 2026-12-15 |
 | [The Wandering Cart](./practice/sql/the-wandering-cart) | SQL | Easy | 2026-12-15 |
-| [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-12-15 |
+| [Before the Cleaners Come](./practice/sql/before-the-cleaners-come) | SQL | Easy | 2026-12-15 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-15 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-15 |
 | [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-12-15 |
