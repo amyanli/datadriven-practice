@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-12-15 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-15 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-12-15 |
-| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-12-15 |
+| [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-12-15 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-15 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-15 |
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-12-15 |
