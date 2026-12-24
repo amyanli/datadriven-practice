@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-12-08 |
 | [Both Sides of the Shelf](./practice/sql/both-sides-of-the-shelf) | SQL | Medium | 2026-12-08 |
 | [Left Hanging](./practice/python/left-hanging) | Python | Easy | 2026-12-08 |
-| [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-12-08 |
+| [Every Day Counts](./practice/python/every-day-counts) | Python | Medium | 2026-12-08 |
 | [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-12-08 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-12-08 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-12-06 |
