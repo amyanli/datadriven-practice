@@ -1,8 +1,8 @@
-# The Link Shrinker
+# Already Taken
 
-*Long addresses have aliases - you give them out, you keep the map.*
+*Latecomers get the longer links*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_link_shrinker)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/already_taken)
 
 ## How it went
 

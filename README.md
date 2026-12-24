@@ -234,7 +234,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Marked for Change](./practice/python/marked-for-change) | Python | Hard | 2026-11-05 |
 | [Neighborly Debts](./practice/python/neighborly-debts) | Python | Hard | 2026-11-05 |
 | [The Number Miner](./practice/python/the-number-miner) | Python | Hard | 2026-11-05 |
-| [The Link Shrinker](./practice/python/the-link-shrinker) | Python | Hard | 2026-11-05 |
+| [Already Taken](./practice/python/already-taken) | Python | Hard | 2026-11-05 |
 | [Three That Hold](./practice/python/three-that-hold) | Python | Medium | 2026-11-05 |
 | [Reasonable Doubt](./practice/python/reasonable-doubt) | Python | Medium | 2026-11-04 |
 | [Assigned Seating](./practice/python/assigned-seating) | Python | Medium | 2026-11-04 |
