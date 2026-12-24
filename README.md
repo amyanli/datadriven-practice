@@ -242,7 +242,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-11-03 |
 | [The Bit Counter](./practice/python/the-bit-counter) | Python | Easy | 2026-11-03 |
 | [Shared Beginnings](./practice/python/shared-beginnings) | Python | Medium | 2026-11-03 |
-| [Roots and Branches](./practice/python/roots-and-branches) | Python | Medium | 2026-11-03 |
+| [What Lies Within](./practice/python/what-lies-within) | Python | Medium | 2026-11-03 |
 | [Rename Keys](./practice/python/rename-keys) | Python | Easy | 2026-11-02 |
 | [Precision and Recall](./practice/python/precision-and-recall) | Python | Easy | 2026-11-02 |
 | [Under Two Roofs](./practice/python/under-two-roofs) | Python | Easy | 2026-11-02 |

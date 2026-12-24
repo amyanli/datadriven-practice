@@ -1,8 +1,8 @@
-# Roots and Branches
+# What Lies Within
 
-*Flat strings carry a hierarchy. Recover it.*
+*Every folder has an inside story*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/roots_and_branches)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/what_lies_within)
 
 ## How it went
 
