@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-12-08 |
 | [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-12-08 |
 | [Creatures of Habit](./practice/sql/creatures-of-habit) | SQL | Hard | 2026-12-08 |
-| [Cache Efficiency](./practice/sql/cache-efficiency) | SQL | Hard | 2026-12-08 |
+| [Life on the Edge](./practice/sql/life-on-the-edge) | SQL | Hard | 2026-12-08 |
 | [Local Weather](./practice/sql/local-weather) | SQL | Hard | 2026-12-08 |
 | [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-12-08 |
 | [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-12-08 |
