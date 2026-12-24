@@ -243,7 +243,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Bit Counter](./practice/python/the-bit-counter) | Python | Easy | 2026-11-03 |
 | [Shared Beginnings](./practice/python/shared-beginnings) | Python | Medium | 2026-11-03 |
 | [What Lies Within](./practice/python/what-lies-within) | Python | Medium | 2026-11-03 |
-| [Rename Keys](./practice/python/rename-keys) | Python | Easy | 2026-11-02 |
+| [Under an Alias](./practice/python/under-an-alias) | Python | Easy | 2026-11-02 |
 | [Crying Fraud](./practice/python/crying-fraud) | Python | Easy | 2026-11-02 |
 | [Under Two Roofs](./practice/python/under-two-roofs) | Python | Easy | 2026-11-02 |
 | [Letters in the Noise](./practice/python/letters-in-the-noise) | Python | Hard | 2026-11-02 |
