@@ -1,8 +1,8 @@
-# Subarray Signal
+# Rising Signal
 
-*One stretch carries the strongest signal.*
+*The strongest stretch has weak moments*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/subarray_signal)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/rising_signal)
 
 ## How it went
 
