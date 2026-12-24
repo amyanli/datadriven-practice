@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-14 |
 | [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-12-14 |
 | [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-12-14 |
-| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-12-14 |
+| [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-12-14 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-14 |
 | [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-12-14 |
 | [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-12-14 |
