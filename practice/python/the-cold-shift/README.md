@@ -1,8 +1,8 @@
-# No Shortcuts
+# The Cold Shift
 
-*The peak value. Built-ins off the table.*
+*It never got warmer than this*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/no_shortcuts)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_cold_shift)
 
 ## How it went
 

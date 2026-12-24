@@ -123,7 +123,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-12-01 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-01 |
 | [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-11-30 |
-| [No Shortcuts](./practice/python/no-shortcuts) | Python | Easy | 2026-11-30 |
+| [The Cold Shift](./practice/python/the-cold-shift) | Python | Easy | 2026-11-30 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-11-30 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-24 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-11-24 |
