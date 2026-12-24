@@ -102,7 +102,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-12-02 |
 | [The New Arrival](./practice/sql/the-new-arrival) | SQL | Hard | 2026-12-02 |
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-12-02 |
-| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-12-02 |
+| [Out of Five Stars](./practice/sql/out-of-five-stars) | SQL | Medium | 2026-12-02 |
 | [Never Just One](./practice/sql/never-just-one) | SQL | Medium | 2026-12-02 |
 | [The Last to Arrive](./practice/python/the-last-to-arrive) | Python | Medium | 2026-12-02 |
 | [Signs of Trouble](./practice/python/signs-of-trouble) | Python | Hard | 2026-12-02 |
