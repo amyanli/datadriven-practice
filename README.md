@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Prolific Few](./practice/sql/the-prolific-few) | SQL | Medium | 2026-12-10 |
 | [Before the Rush](./practice/sql/before-the-rush) | SQL | Medium | 2026-12-10 |
 | [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-12-09 |
-| [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-12-09 |
+| [On Whose Account](./practice/sql/on-whose-account) | SQL | Easy | 2026-12-09 |
 | [The Bug Spotter](./practice/python/the-bug-spotter) | Python | Easy | 2026-12-09 |
 | [The Bouncer](./practice/python/the-bouncer) | Python | Hard | 2026-12-09 |
 | [The Bonus Round](./practice/python/the-bonus-round) | Python | Easy | 2026-12-09 |
