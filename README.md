@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Two Before](./practice/python/the-two-before) | Python | Easy | 2026-12-09 |
 | [Rising Signal](./practice/python/rising-signal) | Python | Medium | 2026-12-09 |
 | [Are We There Yet](./practice/python/are-we-there-yet) | Python | Medium | 2026-12-09 |
-| [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-12-09 |
+| [Prime Shelf Space](./practice/sql/prime-shelf-space) | SQL | Medium | 2026-12-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-12-08 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-08 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-12-08 |
