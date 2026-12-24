@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-12-14 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-12-14 |
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-12-14 |
-| [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-12-14 |
+| [The Usual Damage](./practice/sql/the-usual-damage) | SQL | Hard | 2026-12-14 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-14 |
 | [The Waiting Game](./practice/python/the-waiting-game) | Python | Easy | 2026-12-10 |
 | [The Sneaky Twins](./practice/python/the-sneaky-twins) | Python | Medium | 2026-12-10 |
