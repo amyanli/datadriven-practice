@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/jagged_vapor_7141), commit
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-12-15 |
 | [Already Across](./practice/python/already-across) | Python | Medium | 2026-12-15 |
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-12-15 |
-| [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-12-15 |
+| [Worth Another Year](./practice/sql/worth-another-year) | SQL | Medium | 2026-12-15 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-12-14 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-12-14 |
 | [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-12-14 |
