@@ -1,6 +1,6 @@
 # The Waiting Game
 
-*Patience has a price - and a count.*
+*Warmer days were never promised*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/the_waiting_game)
 
