@@ -1,6 +1,6 @@
 # Assigned Seating
 
-*Your money must share one row*
+*The whole family got one row*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/assigned_seating)
 
