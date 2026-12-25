@@ -1,6 +1,6 @@
 # Cheap Company
 
-*Every cheap thing needs two friends*
+*Every cheap thing needs 2 friends*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/cheap_company)
 
