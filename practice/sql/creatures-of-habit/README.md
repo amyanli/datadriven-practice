@@ -1,6 +1,6 @@
 # Creatures of Habit
 
-*Every big team has one service it can't quit.*
+*The auditor can guess your usual*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/creatures_of_habit)
 
