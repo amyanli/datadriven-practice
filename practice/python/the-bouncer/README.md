@@ -1,6 +1,6 @@
 # The Bouncer
 
-*Every door has a guest list.*
+*You were on the list earlier*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_bouncer)
 
