@@ -1,6 +1,6 @@
 # The Firehose
 
-*A stream arrives out of order. Roll it up, one time window at a time.*
+*Nobody drinks these metrics straight*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_firehose)
 
