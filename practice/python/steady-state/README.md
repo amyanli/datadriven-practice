@@ -1,6 +1,6 @@
 # Steady State
 
-*Turn a jittery stream into a calm read, one step at a time.*
+*This chart has had work done*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/steady_state)
 
