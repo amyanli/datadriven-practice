@@ -1,6 +1,6 @@
 # Personal Bests
 
-*Everyone gets to keep three*
+*Everyone gets remembered for 3 things*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/personal_bests)
 
